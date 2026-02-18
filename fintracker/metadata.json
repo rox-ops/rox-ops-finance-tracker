@@ -1,0 +1,20 @@
+{
+  "name": "fintracker",
+  "description": "A personal finance tracker app with local persistence",
+  "version": "1.0.0+1",
+  "author": "FinTracker Team",
+  "features": [
+    "Dashboard with financial overview",
+    "Transaction management (add, view, delete)",
+    "SQLite local persistence",
+    "Bold and expressive UI design",
+    "Income and expense categorization",
+    "Date and time tracking",
+    "Filter transactions by type",
+    "Swipe to delete functionality",
+    "Pull to refresh"
+  ],
+  "platforms": ["Android", "iOS"],
+  "flutter_version": "3.0.0+",
+  "dart_version": "3.0.0+"
+}
